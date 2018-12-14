@@ -16,6 +16,7 @@
 可以直接使用强类型，把配置文件转换成你的对象直接使用，只要对象的属性与配置中一一对应即可。
 
 `services.Configure<DatabaseOption>(configuration.GetSection("Database"));`
+
 然后在来在构造函数中注入
 
 `public EntityFrameWorkConfigure(IOptions<DatabaseOption> dataBaseOption)`
@@ -30,5 +31,6 @@
 ` public EntityFrameWorkConfigure(IOptionsSnapshot<DatabaseOption> dataBaseOption)`
  `{`
      `_dataBaseOption = dataBaseOption;`
+
  `}`
 
