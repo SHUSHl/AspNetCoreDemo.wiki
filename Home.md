@@ -8,7 +8,7 @@
 # 配置信息读取
 配置的读取要比以前方便很多，直接使用。在ConfigurationBuilder调用Build()方法以后，就可直接取值：
 
-`Configuration = builder.Build();`
+`Configuration = builder.Build();` 
 `var value = Configuration["Section:Key"]`
 
 当配置更新以后，使用Configuration["Section:Key"]得到的也是最新的值。
